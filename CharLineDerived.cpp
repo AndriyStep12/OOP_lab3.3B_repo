@@ -14,7 +14,7 @@ void CharLineDerived::Init(const char* str) {
 
 void CharLineDerived::Read() {
     char buffer[1024];
-    std::cout << "Введіть рядок: ";
+    std::cout << "Введiть рядок: ";
     std::cin.getline(buffer, 1024);
     setS(buffer);
 }
@@ -24,7 +24,7 @@ void CharLineDerived::Display() const {
         std::cout << "Рядок: " << getS() << " (Довжина: " << getN() << ")" << std::endl;
     }
     else {
-        std::cout << "[Порожній рядок]" << std::endl;
+        std::cout << "[Порожнiй рядок]" << std::endl;
     }
 }
 
@@ -34,7 +34,7 @@ std::string CharLineDerived::toString() const {
 
 CharLineDerived makeCharLine(const char* str) {
     if (str == nullptr || str[0] == '\0') {
-        std::cerr << "Помилка: Передано порожній рядок або nullptr. Завершення роботи." << std::endl;
+        std::cerr << "Помилка: Передано порожнiй рядок або nullptr. Завершення роботи." << std::endl;
         exit(1);
     }
 
